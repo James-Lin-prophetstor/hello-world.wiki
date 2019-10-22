@@ -11,5 +11,6 @@ Set iptable FORWARD accept schedule
 
 Install docker 18.09
 
-    [docker](https://github.com/James-Lin-prophetstor/hello-world/wiki/Docker)
+[docker](https://github.com/James-Lin-prophetstor/hello-world/wiki/Docker)
 
+    yum install -y docker-ce-18.09.9-3.el7 docker-ce-cli-18.09.9-3.el7
