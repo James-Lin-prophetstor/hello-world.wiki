@@ -40,8 +40,9 @@ Installing kubeadm, kubelet and kubectl
 	# Set SELinux in permissive mode (effectively disabling it)
 	setenforce 0
 	sed -i 's/^SELINUX=enforcing$/SELINUX=permissive/' /etc/selinux/config
+        sed -i 's/^SELINUX=permissive$/SELINUX=disabled/'  /etc/selinux/config
 
-	yum install -y kubelet kubeadm kubectl --disableexcludes=kubernetes
+	yum install -y kubelet kubeadm kubectl --disablexcludes=kubernetes
 
 	systemctl enable --now kubelet
 
@@ -52,5 +53,5 @@ Some users on RHEL/CentOS 7 have reported issues with traffic being routed incor
 	net.bridge.bridge-nf-call-ip6tables = 1
 	net.bridge.bridge-nf-call-iptables = 1
 	EOF
-	sysctl --system
+	systemctl --system
 
