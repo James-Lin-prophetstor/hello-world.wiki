@@ -38,3 +38,8 @@ install docker-ce
 start and enable the docker service
 
     sudo systemctl start doceker ; sudo systemctl enable docker
+
+remove docker-ce
+
+    sudo yum -y remove docker-ce docker-ce-cli
+    sudo rm -rf /var/lib/docker
