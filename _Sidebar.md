@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/James-Lin-prophetstor/hello-world/wiki)
